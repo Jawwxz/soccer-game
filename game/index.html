@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Senja Soccer — a dusk kickabout</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0d1b12; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; }
+  canvas { display: block; background: #1d6b34; border-radius: 8px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+  #hint {
+    position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: #e8f5e9; font: 13px/1.5 system-ui, sans-serif; text-align: center;
+    text-shadow: 0 1px 2px rgba(0,0,0,.7); pointer-events: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hint">WASD / Arrows — move &nbsp;·&nbsp; Space — pass &nbsp;·&nbsp; X — shoot &nbsp;·&nbsp; Shift — sprint &nbsp;·&nbsp; Click — pass to pointer &nbsp;·&nbsp; R — restart</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
